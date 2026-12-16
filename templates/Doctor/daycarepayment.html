@@ -134,7 +134,7 @@
     </nav> {% endcomment %}
     <div class="data-block1">
         <div class="container-fluid pl-3">
-            <a class="navbar-brand1" href="/DrishtisDesktop/get_unpaid_bills/">
+            <a class="navbar-brand1" href="/BringmycareDesktop/get_unpaid_bills/">
                 <i class="fas fa-arrow-left"></i> <span class="navbar-brand1">Daycare Payment</span>
             </a>
         </div>
@@ -144,7 +144,7 @@
     <div id="loader"></div>
     <!-- Form Section -->
     <div class="container form-container">
-        <form id="paymentForm" method="post" action="/DrishtisDesktop/daycarepayment/?billHeaderId={{bill.billHeader_id}}">
+        <form id="paymentForm" method="post" action="/BringmycareDesktop/daycarepayment/?billHeaderId={{bill.billHeader_id}}">
             {% csrf_token %}
             <!-- Patient Details Section -->
             <div class="form-section">

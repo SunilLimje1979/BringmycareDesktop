@@ -1,5 +1,5 @@
 """
-URL configuration for DrishtisDesktop project.
+URL configuration for BringmycareDesktop project.
 
 The `urlpatterns` list routes URLs to views. For more information please see:
     https://docs.djangoproject.com/en/5.0/topics/http/urls/
@@ -20,6 +20,6 @@ from django.conf import settings
 from django.conf.urls.static import static
 
 urlpatterns = [
-    path('DrishtisDesktop/admin/', admin.site.urls),
-    path('DrishtisDesktop/',include('dapp1.urls')),
+    path('BringmycareDesktop/admin/', admin.site.urls),
+    path('BringmycareDesktop/',include('dapp1.urls')),
 ]+ static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)

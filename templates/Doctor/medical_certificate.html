@@ -96,7 +96,7 @@
 <body>
     {% comment %} <nav class="navbar navbar-orange fixed-top">
         <div class="container-fluid">
-            <a class="navbar-brand" href='/DrishtisDesktop/dashboard/'><i class="fas fa-arrow-left"></i>Medical Certificate</a>
+            <a class="navbar-brand" href='/BringmycareDesktop/dashboard/'><i class="fas fa-arrow-left"></i>Medical Certificate</a>
         </div>
     </nav> {% endcomment %}
     <div class="data-block1">
@@ -233,7 +233,7 @@
             // Fetch and populate the list when the button is clicked
             $('#system-patient-btn').click(function () {
                 $.ajax({
-                    url: '/DrishtisDesktop/fetch_patient_list/',  // Your API endpoint to fetch patient list
+                    url: '/BringmycareDesktop/fetch_patient_list/',  // Your API endpoint to fetch patient list
                     method: 'GET',
                     success: function (data) {
                         let patientList = $('#patient_list');
@@ -269,7 +269,7 @@
                 const selectedPatientId = $(this).data('id');
                 // Fetch selected patient details
                 $.ajax({
-                    url: '/DrishtisDesktop/fetch_selected_patient_details/',  // Your API endpoint
+                    url: '/BringmycareDesktop/fetch_selected_patient_details/',  // Your API endpoint
                     method: 'POST',
                     data: { patient_id: selectedPatientId },
                     success: function (patientData) {

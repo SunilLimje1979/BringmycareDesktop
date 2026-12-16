@@ -219,7 +219,7 @@
                     addKcoContainer.style.display = 'none';
                     addKcoContainer.innerHTML = '';
 
-                    fetch(`/DrishtisDesktop/update_kco/${kcoId}`)
+                    fetch(`/BringmycareDesktop/update_kco/${kcoId}`)
                         .then(response => response.text())
                         .then(html => {
                             updateFormContainer.innerHTML = html;

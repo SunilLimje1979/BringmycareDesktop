@@ -216,7 +216,7 @@
                     addLeaveContainer.style.display = 'none';
                     addLeaveContainer.innerHTML = '';
                     
-                    fetch(`/DrishtisDesktop/updateleave/${leaveDate}`)
+                    fetch(`/BringmycareDesktop/updateleave/${leaveDate}`)
                         .then(response => response.text())
                         .then(html => {
                             updateFormContainer.innerHTML = html;

@@ -287,7 +287,7 @@
           // Add an event listener to the paidBtn button
           paidBtn.addEventListener('click', function() {
               // Send AJAX request to backend API to fetch the PDF link
-              fetch('/DrishtisDesktop/paid/')
+              fetch('/BringmycareDesktop/paid/')
                   .then(response => response.json())
                   .then(data => {
                       // Check the response from the server
@@ -349,7 +349,7 @@ document.getElementById('paymentForm').addEventListener('submit', function(event
     const paidAmount = document.getElementById('paidAmount').value;
 
     // Pass the data to your server endpoint (adjust URL accordingly)
-    fetch('/DrishtisDesktop/paid/', {
+    fetch('/BringmycareDesktop/paid/', {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json',

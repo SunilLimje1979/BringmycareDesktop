@@ -97,7 +97,7 @@
 <body>
     {% comment %} <nav class="navbar navbar-orange fixed-top">
         <div class="container-fluid">
-            <a class="navbar-brand" href='/DrishtisDesktop/dashboard/'><i class="fas fa-arrow-left"></i>Death Certificate</a>
+            <a class="navbar-brand" href='/BringmycareDesktop/dashboard/'><i class="fas fa-arrow-left"></i>Death Certificate</a>
         </div>
     </nav> {% endcomment %}
     <div class="data-block1">
@@ -271,7 +271,7 @@
             $('#system-patient-btn').click(function () { 
                 // Fetch patient list through AJAX
                 $.ajax({
-                    url: '/DrishtisDesktop/fetch_patient_list/',  // Your API endpoint to fetch patient list
+                    url: '/BringmycareDesktop/fetch_patient_list/',  // Your API endpoint to fetch patient list
                     method: 'GET',
                     success: function (data) {
                         // Populate the dropdown with patients
@@ -309,7 +309,7 @@
                 if (selectedPatientId) {
                     // Fetch patient details
                     $.ajax({
-                        url: '/DrishtisDesktop/fetch_selected_patient_details/',  // Your API endpoint to fetch selected patient's details
+                        url: '/BringmycareDesktop/fetch_selected_patient_details/',  // Your API endpoint to fetch selected patient's details
                         method: 'POST',
                         data: { patient_id: selectedPatientId },
                         success: function (patientData) {
@@ -337,7 +337,7 @@
             // Fetch and populate the list when the button is clicked
             $('#system-patient-btn').click(function () {
                 $.ajax({
-                    url: '/DrishtisDesktop/fetch_patient_list/',  // Your API endpoint to fetch patient list
+                    url: '/BringmycareDesktop/fetch_patient_list/',  // Your API endpoint to fetch patient list
                     method: 'GET',
                     success: function (data) {
                         let patientList = $('#patient_list');
@@ -373,7 +373,7 @@
                 const selectedPatientId = $(this).data('id');
                 // Fetch selected patient details
                 $.ajax({
-                    url: '/DrishtisDesktop/fetch_selected_patient_details/',  // Your API endpoint
+                    url: '/BringmycareDesktop/fetch_selected_patient_details/',  // Your API endpoint
                     method: 'POST',
                     data: { patient_id: selectedPatientId },
                     success: function (patientData) {

@@ -101,7 +101,7 @@
  
      <script>
          function loadInitialAssessment(appointmentId, patientId) {
-             fetch(`/DrishtisDesktop/initial_assesment/${appointmentId}?patient_id=${patientId}`, {
+             fetch(`/BringmycareDesktop/initial_assesment/${appointmentId}?patient_id=${patientId}`, {
                  method: 'GET',
                  headers: {
                      'X-Requested-With': 'XMLHttpRequest'
@@ -126,7 +126,7 @@
          }
 
         function addMember(appointmentId) {
-            fetch(`/DrishtisDesktop/add_member/`, {
+            fetch(`/BringmycareDesktop/add_member/`, {
                 method: 'POST',
                 headers: {
                     'X-Requested-With': 'XMLHttpRequest',
@@ -257,7 +257,7 @@
 
     <script>
         function loadInitialAssessment(appointmentId, patientId) {
-            fetch(`/DrishtisDesktop/initial_assesment/${appointmentId}?patient_id=${patientId}`, {
+            fetch(`/BringmycareDesktop/initial_assesment/${appointmentId}?patient_id=${patientId}`, {
                 method: 'GET',
                 headers: {
                     'X-Requested-With': 'XMLHttpRequest',
@@ -282,7 +282,7 @@
         }
 
         function addMember(appointmentId) {
-            fetch(`/DrishtisDesktop/add_member/`, {
+            fetch(`/BringmycareDesktop/add_member/`, {
                 method: 'POST',
                 headers: {
                     'X-Requested-With': 'XMLHttpRequest',

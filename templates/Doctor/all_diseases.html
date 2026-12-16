@@ -212,7 +212,7 @@
                     addDiseaseContainer.style.display = 'none';
                     addDiseaseContainer.innerHTML = '';
 
-                    fetch(`/DrishtisDesktop/update_disease/${diseaseId}`)
+                    fetch(`/BringmycareDesktop/update_disease/${diseaseId}`)
                         .then(response => response.text())
                         .then(html => {
                             updateFormContainer.innerHTML = html;

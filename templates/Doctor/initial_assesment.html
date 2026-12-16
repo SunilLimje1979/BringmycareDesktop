@@ -265,7 +265,7 @@
       const form = document.getElementById('initialAssessmentForm');
       const formData = new FormData(form);
 
-      fetch(`/DrishtisDesktop/initial_assesment/${formData.get('appointment_id')}`, {
+      fetch(`/BringmycareDesktop/initial_assesment/${formData.get('appointment_id')}`, {
           method: 'POST',
           headers: {
               'X-Requested-With': 'XMLHttpRequest',

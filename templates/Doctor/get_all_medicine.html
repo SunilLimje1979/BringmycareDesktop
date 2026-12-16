@@ -238,7 +238,7 @@
                     addMedicineContainer.style.display = 'none';
                     addMedicineContainer.innerHTML = '';
                     
-                    fetch(`/DrishtisDesktop/update_medicine/${medicineId}`)
+                    fetch(`/BringmycareDesktop/update_medicine/${medicineId}`)
                         .then(response => response.text())
                         .then(html => {
                             updateFormContainer.innerHTML = html;
@@ -279,7 +279,7 @@
             event.stopPropagation(); // Prevent card click event
             var confirmed = window.confirm('Are you sure you want to delete this Medicine Details?');
             if (confirmed) {
-                window.location.href = "/DrishtisDesktop/delete_medicine/" + itemId + "/";
+                window.location.href = "/BringmycareDesktop/delete_medicine/" + itemId + "/";
             }
         }
 

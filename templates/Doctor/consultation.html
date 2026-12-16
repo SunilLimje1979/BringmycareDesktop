@@ -264,7 +264,7 @@
                           id="admitToDaycareBtn" 
                           class="btn btn-sm btn-admit" 
                           data-id="{{ get_patient_by_appointment_id.appointment_id}}"
-                          onclick="location.href='/DrishtisDesktop/add_daycare/?appointment_id={{ get_patient_by_appointment_id.appointment_id}}'"> <!-- Pass ID dynamically here -->
+                          onclick="location.href='/BringmycareDesktop/add_daycare/?appointment_id={{ get_patient_by_appointment_id.appointment_id}}'"> <!-- Pass ID dynamically here -->
                           Admit to Daycare
                       </button>
                     </div> 
@@ -901,13 +901,13 @@
 
     document.getElementById('backToAppointmentBtn').addEventListener('click', function(event) {
         event.preventDefault(); // Prevent the default action
-        location.href = '/DrishtisDesktop/get_all_doctor_appointments'; // Navigate to the specified URL
+        location.href = '/BringmycareDesktop/get_all_doctor_appointments'; // Navigate to the specified URL
     });
 
     document.getElementById('completeBtn').addEventListener('click', function() {
         // Send AJAX request to backend API to fetch the PDF link
         event.preventDefault(); 
-        fetch('/DrishtisDesktop/get_pdf_link/')
+        fetch('/BringmycareDesktop/get_pdf_link/')
         .then(response => response.json())
         .then(data => {
             // Check if the response contains the PDF link
@@ -1209,7 +1209,7 @@
           const form = document.getElementById('myForm');
           const formData = new FormData(form);
 
-          fetch(`/DrishtisDesktop/consultation/${formData.get('appointment_id')}/`, {
+          fetch(`/BringmycareDesktop/consultation/${formData.get('appointment_id')}/`, {
               method: 'POST',
               headers: {
                   'X-Requested-With': 'XMLHttpRequest',
@@ -1278,7 +1278,7 @@ document.getElementById('paymentForm').addEventListener('submit', function(event
     const paidAmount = document.getElementById('paymentAmount').value;
     console.log(paidAmount);
     // Pass the data to your server endpoint (adjust URL accordingly)
-    fetch('/DrishtisDesktop/paid/', {
+    fetch('/BringmycareDesktop/paid/', {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json',

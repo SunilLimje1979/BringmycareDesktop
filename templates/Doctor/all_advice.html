@@ -210,7 +210,7 @@
                     addAdviceContainer.style.display = 'none';
                     addAdviceContainer.innerHTML = '';
 
-                    fetch(`/DrishtisDesktop/update_advice/${adviceId}`)
+                    fetch(`/BringmycareDesktop/update_advice/${adviceId}`)
                         .then(response => response.text())
                         .then(html => {
                             updateFormContainer.innerHTML = html;

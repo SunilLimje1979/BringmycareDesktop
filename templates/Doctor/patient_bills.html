@@ -138,7 +138,7 @@
         <!-- Navigation Bar -->
         {% comment %} <nav class="navbar navbar-expand-lg navbar-light navbar-orange fixed-top">
             <div class="container-fluid pl-3">
-                <a class="navbar-brand" href="/DrishtisDesktop/dashboard/">
+                <a class="navbar-brand" href="/BringmycareDesktop/dashboard/">
                     <i class="fas fa-arrow-left"></i> Unpaid Bills
                 </a>
             </div>
@@ -175,7 +175,7 @@
                     </div>
                     <div class="actions-container">
                         <i class="fas fa-file-pdf bill-icon" data-consultation-id="{{ bill.consultation_id}}"></i>
-                        <!-- <a href="/DrishtisDesktop/daycarepayment/?billHeaderId={{ bill.billHeader_id }}">
+                        <!-- <a href="/BringmycareDesktop/daycarepayment/?billHeaderId={{ bill.billHeader_id }}">
                             <i class="fa-regular fa-credit-card pay-icon"></i>
                         </a> -->
                         <i id="payiconId" data-billheader-id="{{ bill.billHeader_id }}"  class="fa-regular fa-credit-card pay-icon"></i>
@@ -202,7 +202,7 @@
 
         // Trigger PDF Download for Daycare Bill
         function downloadDaycareBill(consultationid) {
-            fetch(`/DrishtisDesktop/daycarebillpdf/${consultationid}`)
+            fetch(`/BringmycareDesktop/daycarebillpdf/${consultationid}`)
                 .then(response => {
                     if (response.ok) {
                         return response.blob();
@@ -262,7 +262,7 @@
                     }
 
                     // Fetch payment page for the given billHeaderId
-                    fetch(`/DrishtisDesktop/daycarepayment/?billHeaderId=${billHeaderId}`)
+                    fetch(`/BringmycareDesktop/daycarepayment/?billHeaderId=${billHeaderId}`)
                         .then(response => {
                             if (response.ok) {
                                 return response.text();

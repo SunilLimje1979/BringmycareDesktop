@@ -213,7 +213,7 @@
                     addAllergyContainer.style.display = 'none';
                     addAllergyContainer.innerHTML = '';
 
-                    fetch(`/DrishtisDesktop/update_allergy/${allergyId}`)
+                    fetch(`/BringmycareDesktop/update_allergy/${allergyId}`)
                         .then(response => response.text())
                         .then(html => {
                             updateFormContainer.innerHTML = html;

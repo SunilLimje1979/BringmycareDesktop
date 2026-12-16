@@ -916,7 +916,7 @@
   document.getElementById('daycarebill').addEventListener('click', function (event) {
       event.preventDefault();
       
-      fetch('/DrishtisDesktop/daycarebillcharges/')
+      fetch('/BringmycareDesktop/daycarebillcharges/')
           .then(response => {
               if (response.ok) {
                   return response.blob();
@@ -957,7 +957,7 @@
       $('#overlay').show(); 
 
       // Send AJAX request to backend
-      fetch('/DrishtisDesktop/daycare_finalize/', {
+      fetch('/BringmycareDesktop/daycare_finalize/', {
           method: 'POST',  // Use POST method to send data
           headers: {
               'Content-Type': 'application/json',

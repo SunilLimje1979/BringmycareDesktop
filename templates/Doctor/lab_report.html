@@ -217,7 +217,7 @@
                     addLabContainer.style.display = 'none';
                     addLabContainer.innerHTML = '';
 
-                    fetch(`/DrishtisDesktop/update_lab_report/${labId}`)
+                    fetch(`/BringmycareDesktop/update_lab_report/${labId}`)
                         .then(response => response.text())
                         .then(html => {
                             updateFormContainer.innerHTML = html;
@@ -242,7 +242,7 @@
         function confirmDelete(itemId) {
             var confirmed = window.confirm('Are you sure you want to delete this Lab Report?');
             if (confirmed) {
-                window.location.href = "/DrishtisDesktop/delete_lab_report/" + itemId + "/";
+                window.location.href = "/BringmycareDesktop/delete_lab_report/" + itemId + "/";
             }
         }
 

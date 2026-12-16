@@ -203,7 +203,7 @@
                     addInstructionContainer.style.display = 'none';
                     addInstructionContainer.innerHTML = '';
 
-                    fetch(`/DrishtisDesktop/update_instruction/${instructionId}`)
+                    fetch(`/BringmycareDesktop/update_instruction/${instructionId}`)
                         .then(response => response.text())
                         .then(html => {
                             updateFormContainer.innerHTML = html;

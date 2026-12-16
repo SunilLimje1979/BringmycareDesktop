@@ -200,7 +200,7 @@
                     addUserContainer.style.display = 'none';
                     addUserContainer.innerHTML = '';
                     
-                    fetch(`/DrishtisDesktop/update_user/${userId}`)
+                    fetch(`/BringmycareDesktop/update_user/${userId}`)
                         .then(response => response.text())
                         .then(html => {
                             updateFormContainer.innerHTML = html;
